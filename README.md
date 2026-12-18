@@ -1,6 +1,6 @@
 #✦✦✦
 
-**С днём рождения, Юки! Сияй всегда.**
-*Happy Birthday, Yuki. Keep shining.*
+**С днём рождения, Альвина! Сияй всегда.**
+*Happy Birthday, Alvina. Keep shining.*
 
 #✦✦✦
