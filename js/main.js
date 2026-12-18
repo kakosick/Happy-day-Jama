@@ -1,5 +1,5 @@
 let T,PLAYLIST;
-const PHOTO="assets/images/photo.jpg";
+const PHOTO="";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 let lang="ru";
